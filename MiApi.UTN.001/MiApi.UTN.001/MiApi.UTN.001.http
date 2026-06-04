@@ -1,0 +1,6 @@
+@MiApi.UTN._001_HostAddress = http://localhost:5234
+
+GET {{MiApi.UTN._001_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
