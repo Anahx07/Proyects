@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Api.Consummer/Api.Consummer.csproj" Id="a37c52f1-5c16-4c5f-94c4-90ee38f0a3a8" />
+  <Project Path="MiApi.UTN.001/MiApi.UTN.001.csproj" />
+  <Project Path="MiApp.Test/MiApp.Test.csproj" Id="37627c09-fe85-4b10-862e-bcffb0ee0d05" />
+  <Project Path="MiAppUTN.Modelos/MiAppUTN.Modelos.csproj" Id="c7552e7b-7206-4598-91d1-6d8176513b83" />
+</Solution>

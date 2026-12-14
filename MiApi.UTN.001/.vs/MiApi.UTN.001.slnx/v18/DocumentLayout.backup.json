@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EMELY\\OneDrive\\Documentos_U\\UTN\\TERCERO\\HERRAMIENTAS\\MiApi.UTN.001\\MiApi.UTN.001\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37627C09-FE85-4B10-862E-BCFFB0EE0D05}|MiApp.Test\\MiApp.Test.csproj|c:\\users\\emely\\onedrive\\documentos_u\\utn\\tercero\\herramientas\\miapi.utn.001\\miapi.utn.001\\miapp.test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37627C09-FE85-4B10-862E-BCFFB0EE0D05}|MiApp.Test\\MiApp.Test.csproj|solutionrelative:miapp.test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A37C52F1-5C16-4C5F-94C4-90EE38F0A3A8}|Api.Consummer\\Api.Consummer.csproj|c:\\users\\emely\\onedrive\\documentos_u\\utn\\tercero\\herramientas\\miapi.utn.001\\miapi.utn.001\\api.consummer\\crud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A37C52F1-5C16-4C5F-94C4-90EE38F0A3A8}|Api.Consummer\\Api.Consummer.csproj|solutionrelative:api.consummer\\crud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EMELY\\OneDrive\\Documentos_U\\UTN\\TERCERO\\HERRAMIENTAS\\MiApi.UTN.001\\MiApi.UTN.001\\MiApp.Test\\Program.cs",
+              "RelativeDocumentMoniker": "MiApp.Test\\Program.cs",
+              "ToolTip": "C:\\Users\\EMELY\\OneDrive\\Documentos_U\\UTN\\TERCERO\\HERRAMIENTAS\\MiApi.UTN.001\\MiApi.UTN.001\\MiApp.Test\\Program.cs",
+              "RelativeToolTip": "MiApp.Test\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T17:23:44.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Crud.cs",
+              "DocumentMoniker": "C:\\Users\\EMELY\\OneDrive\\Documentos_U\\UTN\\TERCERO\\HERRAMIENTAS\\MiApi.UTN.001\\MiApi.UTN.001\\Api.Consummer\\Crud.cs",
+              "RelativeDocumentMoniker": "Api.Consummer\\Crud.cs",
+              "ToolTip": "C:\\Users\\EMELY\\OneDrive\\Documentos_U\\UTN\\TERCERO\\HERRAMIENTAS\\MiApi.UTN.001\\MiApi.UTN.001\\Api.Consummer\\Crud.cs",
+              "RelativeToolTip": "Api.Consummer\\Crud.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T17:11:26.823Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

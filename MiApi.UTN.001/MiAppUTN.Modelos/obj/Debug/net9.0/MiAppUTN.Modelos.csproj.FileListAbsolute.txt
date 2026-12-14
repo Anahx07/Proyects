@@ -1,0 +1,11 @@
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\MiAppUTN.Modelos\bin\Debug\net9.0\MiAppUTN.Modelos.deps.json
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\MiAppUTN.Modelos\bin\Debug\net9.0\MiAppUTN.Modelos.dll
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\MiAppUTN.Modelos\bin\Debug\net9.0\MiAppUTN.Modelos.pdb
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\MiAppUTN.Modelos\obj\Debug\net9.0\MiAppUTN.Modelos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\MiAppUTN.Modelos\obj\Debug\net9.0\MiAppUTN.Modelos.AssemblyInfoInputs.cache
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\MiAppUTN.Modelos\obj\Debug\net9.0\MiAppUTN.Modelos.AssemblyInfo.cs
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\MiAppUTN.Modelos\obj\Debug\net9.0\MiAppUTN.Modelos.csproj.CoreCompileInputs.cache
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\MiAppUTN.Modelos\obj\Debug\net9.0\MiAppUTN.Modelos.dll
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\MiAppUTN.Modelos\obj\Debug\net9.0\refint\MiAppUTN.Modelos.dll
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\MiAppUTN.Modelos\obj\Debug\net9.0\MiAppUTN.Modelos.pdb
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\MiAppUTN.Modelos\obj\Debug\net9.0\ref\MiAppUTN.Modelos.dll

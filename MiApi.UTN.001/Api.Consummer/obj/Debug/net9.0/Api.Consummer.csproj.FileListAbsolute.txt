@@ -1,0 +1,11 @@
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\Api.Consummer\bin\Debug\net9.0\Api.Consummer.deps.json
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\Api.Consummer\bin\Debug\net9.0\Api.Consummer.dll
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\Api.Consummer\bin\Debug\net9.0\Api.Consummer.pdb
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\Api.Consummer\obj\Debug\net9.0\Api.Consummer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\Api.Consummer\obj\Debug\net9.0\Api.Consummer.AssemblyInfoInputs.cache
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\Api.Consummer\obj\Debug\net9.0\Api.Consummer.AssemblyInfo.cs
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\Api.Consummer\obj\Debug\net9.0\Api.Consummer.csproj.CoreCompileInputs.cache
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\Api.Consummer\obj\Debug\net9.0\Api.Consummer.dll
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\Api.Consummer\obj\Debug\net9.0\refint\Api.Consummer.dll
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\Api.Consummer\obj\Debug\net9.0\Api.Consummer.pdb
+C:\Users\EMELY\OneDrive\Documentos_U\UTN\TERCERO\HERRAMIENTAS\MiApi.UTN.001\MiApi.UTN.001\Api.Consummer\obj\Debug\net9.0\ref\Api.Consummer.dll
