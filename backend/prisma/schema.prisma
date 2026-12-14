@@ -1,0 +1,79 @@
+// ============================================================
+//  Prisma Schema — E-Commerce Zapatos & Relojes (Reservas)
+// ============================================================
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ── Enums ────────────────────────────────────────────────
+
+enum Role {
+  CLIENT
+  ADMIN
+}
+
+enum Category {
+  SHOES
+  WATCHES
+}
+
+enum ReservationStatus {
+  CONFIRMED
+  CANCELLED
+}
+
+// ── Models ───────────────────────────────────────────────
+
+model User {
+  id           String        @id @default(uuid())
+  name         String
+  email        String        @unique
+  password     String        // hash bcrypt
+  role         Role          @default(CLIENT)
+  phone        String?
+  address      String?       // dirección para envíos a domicilio
+  createdAt    DateTime      @default(now())
+
+  reservations Reservation[]
+
+  @@map("users")
+}
+
+model Product {
+  id            String        @id @default(uuid())
+  name          String
+  category      Category
+  description   String?
+  price         Float
+  discountPrice Float?        // precio con descuento (días festivos)
+  stock         Int           @default(0)
+  imageUrl      String?       // ruta de la foto subida por el admin
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+
+  reservations  Reservation[]
+
+  @@map("products")
+}
+
+model Reservation {
+  id              String            @id @default(uuid())
+  userId          String
+  productId       String
+  quantity        Int
+  status          ReservationStatus @default(CONFIRMED)
+  deliveryAddress String
+  phoneNumber     String
+  createdAt       DateTime          @default(now())
+
+  user            User              @relation(fields: [userId], references: [id])
+  product         Product           @relation(fields: [productId], references: [id])
+
+  @@map("reservations")
+}

@@ -1,0 +1,41 @@
+{
+  "name": "ecommerce-reservas-backend",
+  "version": "1.0.0",
+  "description": "Backend para e-commerce de Zapatos y Relojes — Sistema de Reservas e Inventario",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "nodemon src/app.js",
+    "start": "node src/app.js",
+    "prisma:generate": "npx prisma generate",
+    "prisma:migrate": "npx prisma migrate dev --name init",
+    "prisma:studio": "npx prisma studio",
+    "seed": "node prisma/seed.js",
+    "prisma:reset": "npx prisma migrate reset"
+  },
+  "keywords": [
+    "ecommerce",
+    "reservas",
+    "inventario",
+    "zapatos",
+    "relojes"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "5.22.0",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "prisma": "5.22.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "allowScripts": {
+    "bcrypt@6.0.0": true,
+    "esbuild@0.28.2": true
+  }
+}
